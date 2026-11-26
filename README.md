@@ -31,12 +31,12 @@ npm start
 
 1. Додайте вихідний код і `package-lock.json` до свого Git-репозиторію. Не додавайте `node_modules/`, `.next/` та `out/`.
 2. У Vercel оберіть **Add New → Project**, імпортуйте репозиторій і вкажіть корінь цього проєкту як Root Directory.
-3. Використайте Node.js 24.x, Framework Preset **Next.js**, Install Command `npm ci`, Build Command `npm run build`. Для **Output Directory вимкніть Override**: Vercel має визначити каталог автоматично. Не задавайте `out` вручну. Параметри збірки також записано у `vercel.json`.
+3. Використайте Node.js 24.x, Framework Preset **Next.js**, Install Command `npm ci`, Build Command `npm run build`. У `vercel.json` явно задано **Output Directory `.next`** — службовий каталог збірки Next.js. Ця конфігурація має пріоритет над збереженим значенням у панелі Vercel. Не задавайте `out` як Output Directory для інтеграції Next.js.
 4. Змінні середовища та підключення бази даних не потрібні. Натисніть **Deploy**.
 
 За наявності встановленого Vercel CLI можна виконати `vercel` для попереднього розгортання або `vercel --prod` для production, авторизувавшись у власному обліковому записі.
 
-Якщо попередня спроба завершилася помилкою `out/routes-manifest.json couldn't be found`, оновіть `vercel.json` із цього проєкту, вимкніть **Output Directory → Override** у **Settings → Build and Deployment** та запустіть новий деплой з оновленого коміту. Статичні файли створюються в `out/`, але службовий `routes-manifest.json` розташований у `.next/`; інтеграція Next.js у Vercel обробляє це автоматично. Це відповідає [офіційній інструкції Vercel щодо цієї помилки](https://github.com/vercel/vercel/blob/main/errors/now-next-routes-manifest.md).
+Якщо попередня спроба завершилася помилкою `out/routes-manifest.json couldn't be found`, запустіть новий деплой з останнього коміту, який містить `"outputDirectory": ".next"`. Просте видалення параметра з репозиторію не скидає значення `out`, раніше збережене в налаштуваннях проєкту Vercel. Явне значення `.next` у файлі конфігурації перекриває цю настройку. Статичні файли, як і раніше, створюються в `out/`, а службовий `routes-manifest.json` — у `.next/`; інтеграція Next.js у Vercel знаходить статичний експорт за його метаданими. Якщо лог і далі посилається на `out/routes-manifest.json`, перевірте SHA коміту в Deployment Details і Root Directory: виправлений `vercel.json` має бути в корені застосунку, який збирає Vercel. Дивіться [пріоритет outputDirectory у документації Vercel](https://vercel.com/docs/project-configuration/vercel-json#outputdirectory) та [пояснення помилки манифесту](https://github.com/vercel/vercel/blob/main/errors/now-next-routes-manifest.md).
 
 Статичну папку `out/` також можна розмістити на іншому хостингу. Потрібне обслуговування `index.html` усередині вкладених каталогів; усі чотири маршрути `/test/1/` … `/test/4/` генеруються під час збірки. Не відкривайте `out/index.html` через file://.
 
