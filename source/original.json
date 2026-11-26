@@ -1,0 +1,3201 @@
+{
+  "documentId": "1QwFeHgoZcMytHYKwkjH0s5HzIEruLx8jFaH0keJPl-A",
+  "title": "Тест к уроку 8.1",
+  "revisionId": null,
+  "tabId": null,
+  "paragraphs": [
+    {
+      "text": "Тест 1",
+      "startIndex": 1,
+      "endIndex": 7,
+      "tabId": "t.0",
+      "namedStyleType": "HEADING_1",
+      "isListItem": false
+    },
+    {
+      "text": "1. Какие операторы создают новые вычисляемые столбцы в выборке?",
+      "startIndex": 8,
+      "endIndex": 71,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "IF",
+      "startIndex": 72,
+      "endIndex": 74,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "ORDER BY",
+      "startIndex": 75,
+      "endIndex": 83,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE",
+      "startIndex": 84,
+      "endIndex": 89,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CASE",
+      "startIndex": 90,
+      "endIndex": 94,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "2. Какой оператор применяется чтобы вывести уникальные значения столбца?",
+      "startIndex": 95,
+      "endIndex": 167,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM",
+      "startIndex": 168,
+      "endIndex": 172,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "IF",
+      "startIndex": 173,
+      "endIndex": 175,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "DISTINCT",
+      "startIndex": 176,
+      "endIndex": 184,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE",
+      "startIndex": 185,
+      "endIndex": 190,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "3. Что такое сортировка? Возможно несколько вариантов ответов",
+      "startIndex": 191,
+      "endIndex": 252,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Процесс упорядочивания данных по определенному столбцу или столбцам от большего к меньшему",
+      "startIndex": 253,
+      "endIndex": 343,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Фильтрация",
+      "startIndex": 344,
+      "endIndex": 354,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Получение выборки без дубликатов",
+      "startIndex": 355,
+      "endIndex": 387,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Процесс упорядочивания данных по определенному столбцу или столбцам в алфавитном порядке",
+      "startIndex": 388,
+      "endIndex": 476,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "4. Какое число будет выведено при выполнении запроса:",
+      "startIndex": 477,
+      "endIndex": 530,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT COUNT(DISTINCT name) FROM table",
+      "startIndex": 531,
+      "endIndex": 570,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Данные в столбце name:\u000b 'Платон', 'Аристотель', 'Ницше', 'Кант', 'Гегель', 'Юнг', 'Платон'",
+      "startIndex": 571,
+      "endIndex": 662,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Правильный ответ:\u000b 6",
+      "startIndex": 663,
+      "endIndex": 683,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "5. Какое самое главное отличие операторов IF и CASE?",
+      "startIndex": 684,
+      "endIndex": 736,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "с помощью IF мы можем разделить данные по условию только на две группы. В CASE мы можем прописать несколько условий и, таким образом, получить новый столбец с более чем 2 категориями (группами)",
+      "startIndex": 737,
+      "endIndex": 930,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "оператор IF позволяет нам отсортировать данные по возрастанию, а оператор CASE по убыванию",
+      "startIndex": 931,
+      "endIndex": 1021,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Никаких отличий нет",
+      "startIndex": 1022,
+      "endIndex": 1041,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CASE применяется только для числовых столбцов, а IF для столбцов со строками",
+      "startIndex": 1042,
+      "endIndex": 1118,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "6. Какой оператор Вы будете использовать для того, чтобы отсортировать данные по убыванию (от большего к меньшему)?",
+      "startIndex": 1120,
+      "endIndex": 1235,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ORDER BY column_name",
+      "startIndex": 1236,
+      "endIndex": 1256,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "ORDER BY column_name DESC",
+      "startIndex": 1257,
+      "endIndex": 1282,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "7. Какие уникальные значения будут в столбце grade? Возраст сотрудников (age) — от 18 до 99 лет",
+      "startIndex": 1283,
+      "endIndex": 1378,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT  ",
+      "startIndex": 1379,
+      "endIndex": 1388,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    age,  ",
+      "startIndex": 1389,
+      "endIndex": 1399,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    CASE  ",
+      "startIndex": 1400,
+      "endIndex": 1410,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age BETWEEN 18 AND 25 THEN \"junior\"  ",
+      "startIndex": 1411,
+      "endIndex": 1461,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age > 25 AND age < 40 THEN \"middle\"  ",
+      "startIndex": 1462,
+      "endIndex": 1512,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    END AS grade  ",
+      "startIndex": 1513,
+      "endIndex": 1531,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM table;",
+      "startIndex": 1532,
+      "endIndex": 1543,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 1544,
+      "endIndex": 1545,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "\"junior\", \"middle\", \"senior\"",
+      "startIndex": 1546,
+      "endIndex": 1574,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "\"junior\", \"middle\"",
+      "startIndex": 1575,
+      "endIndex": 1593,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "\"junior\", \"middle\", NULL",
+      "startIndex": 1594,
+      "endIndex": 1618,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "\"junior\", \"middle\", \"\"",
+      "startIndex": 1619,
+      "endIndex": 1641,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "8. Выберите правильный синтаксис (написание) оператора CASE",
+      "startIndex": 1642,
+      "endIndex": 1701,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "CASE IF ... THEN .... ELSE",
+      "startIndex": 1702,
+      "endIndex": 1728,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CASE THEN ... WHEN .... ELSE ... END",
+      "startIndex": 1729,
+      "endIndex": 1765,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CASE WHEN ... THEN .... ELSE ... END",
+      "startIndex": 1766,
+      "endIndex": 1802,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "IF CASE ... END",
+      "startIndex": 1803,
+      "endIndex": 1818,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "9. Что такое алиас (alias)?",
+      "startIndex": 1819,
+      "endIndex": 1846,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Название атрибута в таблице",
+      "startIndex": 1847,
+      "endIndex": 1874,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Название таблицы",
+      "startIndex": 1875,
+      "endIndex": 1891,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Название, присваиваемое столбцу при его создании в выборке",
+      "startIndex": 1892,
+      "endIndex": 1950,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Древнегреческое имя",
+      "startIndex": 1951,
+      "endIndex": 1970,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "10. Что выведет данный запрос?",
+      "startIndex": 1971,
+      "endIndex": 2001,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT  ",
+      "startIndex": 2003,
+      "endIndex": 2012,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    CASE  ",
+      "startIndex": 2013,
+      "endIndex": 2023,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN 1 = 1 THEN \"Yes\"  ",
+      "startIndex": 2024,
+      "endIndex": 2055,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        ELSE \"No\"  ",
+      "startIndex": 2056,
+      "endIndex": 2075,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    END  ",
+      "startIndex": 2076,
+      "endIndex": 2085,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM table",
+      "startIndex": 2086,
+      "endIndex": 2096,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Всю таблицу и дополнительный столбец со значениями \"No\" и \"Yes\"",
+      "startIndex": 2097,
+      "endIndex": 2161,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Один столбец со значениями \"No\" и \"Yes\"",
+      "startIndex": 2162,
+      "endIndex": 2201,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Один столбец где все значения \"Yes\"",
+      "startIndex": 2202,
+      "endIndex": 2237,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Один столбец где все значения \"No\"",
+      "startIndex": 2238,
+      "endIndex": 2272,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "11. При использовании оператора CASE при создании выборки (с запросом SELECT) сохраняется ли полученный новый столбец в таблице?\u000b",
+      "startIndex": 2273,
+      "endIndex": 2402,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Нет, столбец отображается только в результатах выполнения запроса. Структура таблицы остается неизменной",
+      "startIndex": 2403,
+      "endIndex": 2507,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Да, в таблицу добавляется дополнительный столбец",
+      "startIndex": 2508,
+      "endIndex": 2556,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "12. Установите соответствия между операторами и их применением:",
+      "startIndex": 2557,
+      "endIndex": 2620,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT",
+      "startIndex": 2621,
+      "endIndex": 2627,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE",
+      "startIndex": 2628,
+      "endIndex": 2633,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CASE",
+      "startIndex": 2634,
+      "endIndex": 2638,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "ORDER BY",
+      "startIndex": 2639,
+      "endIndex": 2647,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Создает дополнительный столбец в соответствии с условиями",
+      "startIndex": 2648,
+      "endIndex": 2705,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Сортирует данные",
+      "startIndex": 2706,
+      "endIndex": 2722,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Фильтрует данные",
+      "startIndex": 2723,
+      "endIndex": 2739,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Формирует выборку",
+      "startIndex": 2740,
+      "endIndex": 2757,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Ответ a → 4, b → 3, c → 1, d → 2",
+      "startIndex": 2758,
+      "endIndex": 2790,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Тест 2",
+      "startIndex": 2793,
+      "endIndex": 2799,
+      "tabId": "t.0",
+      "namedStyleType": "HEADING_1",
+      "isListItem": false
+    },
+    {
+      "text": "1. Как выбрать все столбцы таблицы в запросе SELECT\u000bТаблица table со столбцами col1, col2, col3",
+      "startIndex": 2800,
+      "endIndex": 2895,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT columns FROM table",
+      "startIndex": 2896,
+      "endIndex": 2921,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table",
+      "startIndex": 2922,
+      "endIndex": 2941,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT table FROM table",
+      "startIndex": 2942,
+      "endIndex": 2965,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT col1, col2, col3 FROM table",
+      "startIndex": 2966,
+      "endIndex": 3000,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "2. Какой запрос выведет одну строку (включающую столбцы name, salary) с максимальной заработной платой?\u000bТаблица table со столбцами name, salary",
+      "startIndex": 3001,
+      "endIndex": 3144,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT salary FROM table WHERE salary = MAX(salary)",
+      "startIndex": 3145,
+      "endIndex": 3196,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table ORDER BY salary DESC",
+      "startIndex": 3197,
+      "endIndex": 3237,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT MAX(salary) FROM table",
+      "startIndex": 3238,
+      "endIndex": 3267,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT name, salary FROM table ORDER BY salary DESC LIMIT 1",
+      "startIndex": 3268,
+      "endIndex": 3327,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "3. Сколько строк выведет данный запрос?\u000bТаблица table со столбцами id (integer), price (integer), product_name (varchar)\u000bВ таблице 10 записей",
+      "startIndex": 3328,
+      "endIndex": 3469,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table  ",
+      "startIndex": 3470,
+      "endIndex": 3492,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "WHERE (price < 10 AND price > 10) AND price = 10",
+      "startIndex": 3493,
+      "endIndex": 3541,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "0",
+      "startIndex": 3542,
+      "endIndex": 3544,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "1",
+      "startIndex": 3545,
+      "endIndex": 3546,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "10",
+      "startIndex": 3547,
+      "endIndex": 3549,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Зависит от содержимого таблицы",
+      "startIndex": 3550,
+      "endIndex": 3580,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "4. Сколько строк выведет данный запрос?\u000bТаблица table со столбцами id (integer), price (integer), product_name (varchar)\u000bВ таблице 10 записей",
+      "startIndex": 3581,
+      "endIndex": 3722,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table  ",
+      "startIndex": 3723,
+      "endIndex": 3745,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "WHERE (price < 10 OR price >= 10) OR (price = 10 AND price = 5)",
+      "startIndex": 3746,
+      "endIndex": 3809,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "0",
+      "startIndex": 3810,
+      "endIndex": 3812,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "5",
+      "startIndex": 3813,
+      "endIndex": 3814,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "10",
+      "startIndex": 3815,
+      "endIndex": 3817,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Зависит от содержимого таблицы",
+      "startIndex": 3818,
+      "endIndex": 3848,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "5. Какой синтаксис написание оператора CASE корректен?",
+      "startIndex": 3849,
+      "endIndex": 3903,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "CASE THEN .... WHEN ... ELSE ... END",
+      "startIndex": 3904,
+      "endIndex": 3940,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "END CASE .... WHEN.... THEN",
+      "startIndex": 3941,
+      "endIndex": 3968,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHEN CASE .... THEN CASE .... END",
+      "startIndex": 3969,
+      "endIndex": 4002,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CASE WHEN ... THEN .... ELSE ... END",
+      "startIndex": 4003,
+      "endIndex": 4039,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "6. Установите последовательность выполнения запроса (не написания, а выполнения):",
+      "startIndex": 4040,
+      "endIndex": 4121,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM",
+      "startIndex": 4122,
+      "endIndex": 4126,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE",
+      "startIndex": 4127,
+      "endIndex": 4132,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT",
+      "startIndex": 4133,
+      "endIndex": 4139,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "ORDER BY",
+      "startIndex": 4140,
+      "endIndex": 4148,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "(порядок верный)",
+      "startIndex": 4149,
+      "endIndex": 4165,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "7. Как отфильтровать данные из таблицы, оставив только записи, в которых значения столбца col1 больше суммы значений столбцов col2 и col3?\u000bТаблица table со столбцами col1 (integer), col2 (integer), col3 (integer)",
+      "startIndex": 4166,
+      "endIndex": 4378,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table ORDER BY col1 > col2 + col3",
+      "startIndex": 4379,
+      "endIndex": 4426,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT *, CASE WHEN col1 > col2 + col3 THEN \"1\" ELSE 0 END FROM table",
+      "startIndex": 4427,
+      "endIndex": 4496,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table WHERE col1 > col2 + col3",
+      "startIndex": 4497,
+      "endIndex": 4541,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT col1 > col2 + col3 FROM table",
+      "startIndex": 4542,
+      "endIndex": 4578,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "8. Выбрать все записи, для которых в столбце name присутствуют пропуски\u000bТаблица table со столбцами name (varchar), city (varchar)",
+      "startIndex": 4579,
+      "endIndex": 4708,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM name WHERE city = \"NULL\"",
+      "startIndex": 4709,
+      "endIndex": 4747,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table WHERE name IS NOT NULL",
+      "startIndex": 4748,
+      "endIndex": 4790,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table WHERE name LIKE \"NULL\"",
+      "startIndex": 4791,
+      "endIndex": 4833,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table WHERE name IS NULL",
+      "startIndex": 4834,
+      "endIndex": 4872,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "9. Вывести уникальные записи из таблицы. В таблице присутствуют полные дубликаты строк\u000bТаблица table со столбцами name (varchar), city (varchar)",
+      "startIndex": 4873,
+      "endIndex": 5017,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table",
+      "startIndex": 5018,
+      "endIndex": 5037,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT DISTINCT name FROM table",
+      "startIndex": 5038,
+      "endIndex": 5069,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT DISTINCT city FROM table",
+      "startIndex": 5070,
+      "endIndex": 5101,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT DISTINCT name, city FROM table",
+      "startIndex": 5102,
+      "endIndex": 5139,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "10. Вывести из таблицы атрибуты name, age, hobby, а также дополнительный столбец со значениями: если возраст меньше 40 и хобби \"fishing\" — то значение \"you are lazy coala\", если возраст от 40 до 70 и хобби \"alpinism\" — значение \"you are brave\". В остальных случаях должны стоять пропуски\u000bТаблица table со столбцами name (varchar), age (integer), hobby (varchar)",
+      "startIndex": 5140,
+      "endIndex": 5501,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 5502,
+      "endIndex": 5502,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT *,  ",
+      "startIndex": 5503,
+      "endIndex": 5515,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    CASE  ",
+      "startIndex": 5516,
+      "endIndex": 5526,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age < 40 and hobby = \"fishing\" THEN \"you are lazy coala\"  ",
+      "startIndex": 5527,
+      "endIndex": 5598,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age < 40 and hobby = \"fishing\" THEN \"you are brave\"  ",
+      "startIndex": 5599,
+      "endIndex": 5665,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    END  ",
+      "startIndex": 5666,
+      "endIndex": 5675,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM table",
+      "startIndex": 5676,
+      "endIndex": 5686,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 5687,
+      "endIndex": 5688,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT *,  ",
+      "startIndex": 5689,
+      "endIndex": 5701,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    CASE  ",
+      "startIndex": 5702,
+      "endIndex": 5712,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age < 40 and hobby = \"fishing\" THEN \"you are lazy coala\"  ",
+      "startIndex": 5713,
+      "endIndex": 5784,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age BETWEEN 40 AND 70 and hobby = \"alpinism\" THEN \"you are brave\"  ",
+      "startIndex": 5785,
+      "endIndex": 5865,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    END  ",
+      "startIndex": 5866,
+      "endIndex": 5875,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM table",
+      "startIndex": 5876,
+      "endIndex": 5886,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 5887,
+      "endIndex": 5888,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT *,  ",
+      "startIndex": 5889,
+      "endIndex": 5901,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    CASE  ",
+      "startIndex": 5902,
+      "endIndex": 5912,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age < 40 and hobby = \"fishing\" THEN \"you are lazy coala\"  ",
+      "startIndex": 5913,
+      "endIndex": 5984,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age < 40 and hobby = \"fishing\" THEN \"you are brave\"  ",
+      "startIndex": 5985,
+      "endIndex": 6051,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        ELSE hobby  ",
+      "startIndex": 6052,
+      "endIndex": 6072,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    END  ",
+      "startIndex": 6073,
+      "endIndex": 6082,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM table",
+      "startIndex": 6083,
+      "endIndex": 6093,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 6094,
+      "endIndex": 6095,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT  ",
+      "startIndex": 6096,
+      "endIndex": 6105,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    CASE  ",
+      "startIndex": 6106,
+      "endIndex": 6116,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age < 40 and hobby = \"fishing\" THEN \"you are lazy coala\"  ",
+      "startIndex": 6117,
+      "endIndex": 6188,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "        WHEN age BETWEEN 40 AND 70 and hobby = \"alpinism\" THEN \"you are brave\"  ",
+      "startIndex": 6189,
+      "endIndex": 6269,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "    END  ",
+      "startIndex": 6270,
+      "endIndex": 6279,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM table",
+      "startIndex": 6280,
+      "endIndex": 6290,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "11. Язык Определения Данных в контексте баз данных, предназначенный для определения и управления структурой базы данных. Позволяет создавать, изменять и удалять объекты базы данных, такие как таблицы, индексы и представления.",
+      "startIndex": 6291,
+      "endIndex": 6517,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "DML",
+      "startIndex": 6518,
+      "endIndex": 6521,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "DDL",
+      "startIndex": 6522,
+      "endIndex": 6525,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SQL",
+      "startIndex": 6526,
+      "endIndex": 6529,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "XYZ",
+      "startIndex": 6530,
+      "endIndex": 6533,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "12. Установите соответствия между операторами и их действиями",
+      "startIndex": 6534,
+      "endIndex": 6595,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM → 7. Выбор таблицы",
+      "startIndex": 6596,
+      "endIndex": 6619,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE → 3. Фильтрация данных",
+      "startIndex": 6620,
+      "endIndex": 6648,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "INSERT INTO → 6. Вставка записей в таблицу",
+      "startIndex": 6649,
+      "endIndex": 6691,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CREATE VIEW → 5. Создание представления",
+      "startIndex": 6692,
+      "endIndex": 6731,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "IF → 2. Формирование вычисляемого столбца, в котором значение определяется выполнением условия",
+      "startIndex": 6732,
+      "endIndex": 6826,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "ORDER BY → 4. Сортировка данных",
+      "startIndex": 6827,
+      "endIndex": 6858,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "DISTINCT → 1. Вывод уникальных значений",
+      "startIndex": 6859,
+      "endIndex": 6898,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "13. Какой запрос нужно запустить в самом начале, чтобы не прописывать имя базы данных перед именем таблицы",
+      "startIndex": 6899,
+      "endIndex": 7005,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "GO database_name",
+      "startIndex": 7006,
+      "endIndex": 7022,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WORK WITH database_name",
+      "startIndex": 7023,
+      "endIndex": 7046,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "USE database_name",
+      "startIndex": 7047,
+      "endIndex": 7064,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "PLEASE database_name",
+      "startIndex": 7065,
+      "endIndex": 7085,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "14. Какой или какие запросы некорректны при вставке строк в таблицу",
+      "startIndex": 7086,
+      "endIndex": 7153,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": " Таблица table со столбцами",
+      "startIndex": 7154,
+      "endIndex": 7181,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": " ",
+      "startIndex": 7182,
+      "endIndex": 7183,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "id PRIMARY KEY NOT NULL AUTO_INCREMENT",
+      "startIndex": 7184,
+      "endIndex": 7222,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "name varchar(10) NOT NULL",
+      "startIndex": 7223,
+      "endIndex": 7248,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "address varchar(100) NOT NULL",
+      "startIndex": 7249,
+      "endIndex": 7278,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "INSERT INTO table ('ddsdsd',  'qddqdqdq')",
+      "startIndex": 7279,
+      "endIndex": 7320,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "INSERT INTO table (name, address) VALUES (\"sdsdsdsddsd\", \"qsq\")",
+      "startIndex": 7321,
+      "endIndex": 7384,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "INSERT INTO table (id, name, address) VALUES(5, \"sdsd\", \"sdqds\")",
+      "startIndex": 7385,
+      "endIndex": 7449,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "INSERT INTO table (name) VALUES (\"sddsds\")",
+      "startIndex": 7450,
+      "endIndex": 7492,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "15. Нужно создать таблицу с показателями здоровья пациентов (если что, предполагается что пациенты все еще живы и чувствуют себя неплохо)",
+      "startIndex": 7493,
+      "endIndex": 7630,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": " В таблице должны быть 5 столбцов:",
+      "startIndex": 7631,
+      "endIndex": 7665,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "имя",
+      "startIndex": 7666,
+      "endIndex": 7669,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "температура",
+      "startIndex": 7670,
+      "endIndex": 7681,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "нижнее артериальное давление",
+      "startIndex": 7682,
+      "endIndex": 7710,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "верхнее артериальное давление",
+      "startIndex": 7711,
+      "endIndex": 7740,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "пульс",
+      "startIndex": 7741,
+      "endIndex": 7746,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "В каком запросе по созданию таблицы используются корректные и оптимальные типы данных ",
+      "startIndex": 7747,
+      "endIndex": 7833,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 7834,
+      "endIndex": 7834,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "СREATE TABLE health",
+      "startIndex": 7835,
+      "endIndex": 7855,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "(",
+      "startIndex": 7856,
+      "endIndex": 7857,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "name varchar(30) ,",
+      "startIndex": 7858,
+      "endIndex": 7876,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "temperature decimal (4,1) ,",
+      "startIndex": 7877,
+      "endIndex": 7904,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "low_pression integer (3),",
+      "startIndex": 7905,
+      "endIndex": 7930,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "hight_pression integer (3) ,",
+      "startIndex": 7931,
+      "endIndex": 7959,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "puls text",
+      "startIndex": 7960,
+      "endIndex": 7969,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": ")",
+      "startIndex": 7970,
+      "endIndex": 7971,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 7972,
+      "endIndex": 7973,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "СREATE TABLE health",
+      "startIndex": 7974,
+      "endIndex": 7994,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "(",
+      "startIndex": 7995,
+      "endIndex": 7996,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "name varchar(30) ,",
+      "startIndex": 7997,
+      "endIndex": 8015,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "temperature tinyint ,",
+      "startIndex": 8016,
+      "endIndex": 8037,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "low_pression integer ,",
+      "startIndex": 8038,
+      "endIndex": 8060,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "hight_pression integer ,",
+      "startIndex": 8061,
+      "endIndex": 8085,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "puls integer,",
+      "startIndex": 8086,
+      "endIndex": 8099,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": ")",
+      "startIndex": 8100,
+      "endIndex": 8101,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 8102,
+      "endIndex": 8103,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "СREATE TABLE health",
+      "startIndex": 8104,
+      "endIndex": 8124,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "(",
+      "startIndex": 8125,
+      "endIndex": 8126,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "name varchar(30) ,",
+      "startIndex": 8127,
+      "endIndex": 8145,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "temperature decimal (8,2) ,",
+      "startIndex": 8146,
+      "endIndex": 8173,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "low_pression integer ,",
+      "startIndex": 8174,
+      "endIndex": 8196,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "hight_pression integer ,",
+      "startIndex": 8197,
+      "endIndex": 8221,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "puls integer",
+      "startIndex": 8222,
+      "endIndex": 8234,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": ")",
+      "startIndex": 8235,
+      "endIndex": 8236,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 8237,
+      "endIndex": 8238,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "СREATE TABLE health",
+      "startIndex": 8239,
+      "endIndex": 8259,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "(",
+      "startIndex": 8260,
+      "endIndex": 8261,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "name varchar(30) ,",
+      "startIndex": 8262,
+      "endIndex": 8280,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "temperature decimal (4,1) ,",
+      "startIndex": 8281,
+      "endIndex": 8308,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "low_pression integer ,",
+      "startIndex": 8309,
+      "endIndex": 8331,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "hight_pression integer ,",
+      "startIndex": 8332,
+      "endIndex": 8356,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "puls integer",
+      "startIndex": 8357,
+      "endIndex": 8369,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": ")",
+      "startIndex": 8370,
+      "endIndex": 8371,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 8372,
+      "endIndex": 8373,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "16. Можно ли одной командой полностью удалить базу данных со всеми таблицами?",
+      "startIndex": 8374,
+      "endIndex": 8451,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Да",
+      "startIndex": 8452,
+      "endIndex": 8454,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Нет",
+      "startIndex": 8455,
+      "endIndex": 8458,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Тест 3",
+      "startIndex": 8462,
+      "endIndex": 8468,
+      "tabId": "t.0",
+      "namedStyleType": "HEADING_1",
+      "isListItem": false
+    },
+    {
+      "text": "1. Как вы поняли что такое JOIN?",
+      "startIndex": 8469,
+      "endIndex": 8501,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Это метод позволяющий объединить таблицы горизонтально, то есть добавить строки из одной таблицы в другую",
+      "startIndex": 8502,
+      "endIndex": 8607,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Я не понял",
+      "startIndex": 8608,
+      "endIndex": 8618,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Это метод, которые позволяет создать новую таблицу на основе 2 таблиц с именами столбцов из первой таблицы и значениями из второй",
+      "startIndex": 8619,
+      "endIndex": 8748,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Это метод, позволяющий объединить таблицы вертикально, то есть сформировать выборку, состоящую из столбцов разных таблиц",
+      "startIndex": 8749,
+      "endIndex": 8869,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "2. Что необходимо знать чтобы сджойнить таблицы? Возможно несколько ответов",
+      "startIndex": 8870,
+      "endIndex": 8945,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Названия таблиц, которые мы хотим объединить",
+      "startIndex": 8946,
+      "endIndex": 8990,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Количество столбцов в каждой таблице",
+      "startIndex": 8991,
+      "endIndex": 9027,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "По какому общему столбцу мы будем объединять таблицы",
+      "startIndex": 9028,
+      "endIndex": 9080,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Количество строк в каждой таблице",
+      "startIndex": 9081,
+      "endIndex": 9114,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "3. Верно ли утверждение CROSS JOIN — это объединение таблиц, при котором мы можем не указывать по какому общему столбцу нужно объединять таблицы?",
+      "startIndex": 9115,
+      "endIndex": 9260,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Нет, в CROSS JOIN мы всегда должны прописывать ON table1.common_col = table2.common_col",
+      "startIndex": 9261,
+      "endIndex": 9348,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Да, поскольку при таком виде JOIN каждой строке первой таблицы соответствуют все строки второй таблицы",
+      "startIndex": 9349,
+      "endIndex": 9451,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "4. Если при объединении таблиц мы напишем просто JOIN то какому из видов он будет соответствовать",
+      "startIndex": 9452,
+      "endIndex": 9549,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "INNER JOIN",
+      "startIndex": 9550,
+      "endIndex": 9560,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "FULL OUTER JOIN",
+      "startIndex": 9561,
+      "endIndex": 9576,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "RIGHT JOIN",
+      "startIndex": 9577,
+      "endIndex": 9587,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "LEFT JOIN",
+      "startIndex": 9588,
+      "endIndex": 9597,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "5. Сколько строк будет в результате запроса",
+      "startIndex": 9598,
+      "endIndex": 9641,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table1 INNER JOIN table2",
+      "startIndex": 9642,
+      "endIndex": 9681,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 9682,
+      "endIndex": 9722,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "если table1.common_col содержит значения (5, 12, 14, 27, 1, 88), a table2.common_col содержит значения (3, 5, 89, 2, 16, 10) ",
+      "startIndex": 9723,
+      "endIndex": 9849,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Ответ: 1",
+      "startIndex": 9850,
+      "endIndex": 9858,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "6. Сколько строк будет в результате запроса ",
+      "startIndex": 9859,
+      "endIndex": 9903,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table1 LEFT JOIN table2",
+      "startIndex": 9904,
+      "endIndex": 9942,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 9943,
+      "endIndex": 9983,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 9984,
+      "endIndex": 9985,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "если table1.common_col содержит значения (5, 12, 14, 27, 1, 88), a table2.common_col содержит значения (3, 5, 89) ",
+      "startIndex": 9986,
+      "endIndex": 10100,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Ответ: 6",
+      "startIndex": 10101,
+      "endIndex": 10109,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "7. Как по другому можно написать запрос ",
+      "startIndex": 10110,
+      "endIndex": 10150,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT * FROM table1 LEFT JOIN table2",
+      "startIndex": 10151,
+      "endIndex": 10189,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 10190,
+      "endIndex": 10230,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 10231,
+      "endIndex": 10232,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 10233,
+      "endIndex": 10233,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table1 RIGHT JOIN table2",
+      "startIndex": 10234,
+      "endIndex": 10273,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 10274,
+      "endIndex": 10314,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 10315,
+      "endIndex": 10316,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table2 RIGHT JOIN table1",
+      "startIndex": 10317,
+      "endIndex": 10356,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 10357,
+      "endIndex": 10397,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": " ",
+      "startIndex": 10398,
+      "endIndex": 10400,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table1 CROSS JOIN table2",
+      "startIndex": 10401,
+      "endIndex": 10440,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 10441,
+      "endIndex": 10481,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 10482,
+      "endIndex": 10483,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM table1 FULL OUTER JOIN table2",
+      "startIndex": 10484,
+      "endIndex": 10528,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON table1.common_col = table2.common_col",
+      "startIndex": 10529,
+      "endIndex": 10569,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 10570,
+      "endIndex": 10571,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "8. Вид JOIN при котором в результирующую выборку попадут все записи из  правой и левой таблицы. В тех записях, которые не удовлетворяют условию, в полях иной таблиц стоят null. ",
+      "startIndex": 10572,
+      "endIndex": 10749,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "RIGHT JOIN",
+      "startIndex": 10750,
+      "endIndex": 10760,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "LEFT JOIN",
+      "startIndex": 10761,
+      "endIndex": 10770,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "CROSS JOIN",
+      "startIndex": 10771,
+      "endIndex": 10781,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "FULL OUTER JOIN",
+      "startIndex": 10782,
+      "endIndex": 10797,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "9. Правильный синтаксис JOIN",
+      "startIndex": 10800,
+      "endIndex": 10828,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT table1, table2 JOIN ON table1.common_col = table2.common_col",
+      "startIndex": 10829,
+      "endIndex": 10896,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT table1 JOIN table2 ON table1.common_col = table2.common_col",
+      "startIndex": 10897,
+      "endIndex": 10963,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM  table1 JOIN table2 ON table1.common_col = table2.common_col",
+      "startIndex": 10964,
+      "endIndex": 11038,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "FROM  table1 JOIN table2 ON table1.common_col = table2.common_col SELECT *",
+      "startIndex": 11039,
+      "endIndex": 11113,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "10. Есть две таблицы",
+      "startIndex": 11114,
+      "endIndex": 11134,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Customers (id, name, product)",
+      "startIndex": 11135,
+      "endIndex": 11164,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Products (product, price)",
+      "startIndex": 11165,
+      "endIndex": 11190,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Какой или какие запросы корректны?",
+      "startIndex": 11191,
+      "endIndex": 11225,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 11226,
+      "endIndex": 11226,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM Customers",
+      "startIndex": 11227,
+      "endIndex": 11251,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "LEFT JOIN Products",
+      "startIndex": 11252,
+      "endIndex": 11270,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON Customers.product = Products.product",
+      "startIndex": 11271,
+      "endIndex": 11310,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 11311,
+      "endIndex": 11312,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM Customers",
+      "startIndex": 11313,
+      "endIndex": 11337,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "LEFT JOIN Products",
+      "startIndex": 11338,
+      "endIndex": 11356,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON c.product = p.product",
+      "startIndex": 11357,
+      "endIndex": 11381,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 11382,
+      "endIndex": 11383,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM Customers c",
+      "startIndex": 11384,
+      "endIndex": 11410,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "LEFT JOIN Products p",
+      "startIndex": 11411,
+      "endIndex": 11431,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "ON c.id = p.id",
+      "startIndex": 11432,
+      "endIndex": 11446,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 11447,
+      "endIndex": 11448,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT * FROM Customers ",
+      "startIndex": 11449,
+      "endIndex": 11474,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "LEFT JOIN Products ",
+      "startIndex": 11475,
+      "endIndex": 11494,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "USING (product)",
+      "startIndex": 11495,
+      "endIndex": 11510,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Тест 4",
+      "startIndex": 11511,
+      "endIndex": 11518,
+      "tabId": "t.0",
+      "namedStyleType": "HEADING_1",
+      "isListItem": false
+    },
+    {
+      "text": "1. Какой оператор позволяет нам сгруппировать данные?",
+      "startIndex": 11519,
+      "endIndex": 11572,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "HAVING",
+      "startIndex": 11573,
+      "endIndex": 11579,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "GROUP BY",
+      "startIndex": 11580,
+      "endIndex": 11588,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE",
+      "startIndex": 11589,
+      "endIndex": 11594,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "GROUP_CONCAT",
+      "startIndex": 11595,
+      "endIndex": 11607,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "2. Какой запрос верен? Возможны несколько вариантов ответа",
+      "startIndex": 11608,
+      "endIndex": 11666,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Таблица Customers:",
+      "startIndex": 11667,
+      "endIndex": 11685,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "customer_first_name varchar(10) NOT NULL,",
+      "startIndex": 11686,
+      "endIndex": 11727,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "order_price decimal(8,2) NOT NULL",
+      "startIndex": 11728,
+      "endIndex": 11761,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "order_id integer PRIMARY KEY AUTO_INCREMENT NOT NULL",
+      "startIndex": 11762,
+      "endIndex": 11814,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Найти количество покупок и суммарную цену для каждого покупателя, которого зовут George Вывести только записи, где количество покупок больше 3",
+      "startIndex": 11816,
+      "endIndex": 11958,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": " ",
+      "startIndex": 11959,
+      "endIndex": 11960,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT customer_first_name, COUNT(order_id), SUM(order_price)",
+      "startIndex": 11961,
+      "endIndex": 12023,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM Customers",
+      "startIndex": 12024,
+      "endIndex": 12038,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "GROUP BY customer_first_name",
+      "startIndex": 12039,
+      "endIndex": 12067,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "HAVING customer_first_name LIKE \"%George%\" OR COUNT(order_id)>3",
+      "startIndex": 12068,
+      "endIndex": 12131,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 12132,
+      "endIndex": 12133,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT customer_first_name, COUNT(order_id), SUM(order_price)",
+      "startIndex": 12134,
+      "endIndex": 12196,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM Customers",
+      "startIndex": 12197,
+      "endIndex": 12211,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "WHERE customer_first_name LIKE \"%George%\"",
+      "startIndex": 12212,
+      "endIndex": 12253,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "GROUP BY customer_first_name",
+      "startIndex": 12254,
+      "endIndex": 12282,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "HAVING COUNT(order_id)>3",
+      "startIndex": 12283,
+      "endIndex": 12307,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 12308,
+      "endIndex": 12309,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT customer_first_name, COUNT(order_id), SUM(order_price)",
+      "startIndex": 12310,
+      "endIndex": 12372,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM Customers",
+      "startIndex": 12373,
+      "endIndex": 12387,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "WHERE customer_first_name LIKE \"%George%\" AND COUNT(order_id) > 3",
+      "startIndex": 12388,
+      "endIndex": 12453,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 12454,
+      "endIndex": 12455,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 12456,
+      "endIndex": 12456,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SELECT customer_first_name, COUNT(order_id), SUM(order_price)",
+      "startIndex": 12457,
+      "endIndex": 12519,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM Customers",
+      "startIndex": 12520,
+      "endIndex": 12534,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "GROUP BY customer_first_name",
+      "startIndex": 12535,
+      "endIndex": 12563,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "HAVING customer_first_name LIKE \"%George%\" AND COUNT(order_id)>3",
+      "startIndex": 12564,
+      "endIndex": 12628,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "",
+      "startIndex": 12629,
+      "endIndex": 12630,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "3. Сколько строк выведет запрос",
+      "startIndex": 12631,
+      "endIndex": 12662,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT order_id, MAX(order_price)",
+      "startIndex": 12663,
+      "endIndex": 12697,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM Customers",
+      "startIndex": 12698,
+      "endIndex": 12712,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "GROUP BY 1",
+      "startIndex": 12713,
+      "endIndex": 12723,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Таблица Customers:",
+      "startIndex": 12724,
+      "endIndex": 12743,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "- customer_first_name varchar(10) NOT NULL,",
+      "startIndex": 12744,
+      "endIndex": 12787,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "- order_price decimal(8,2) NOT NULL",
+      "startIndex": 12788,
+      "endIndex": 12823,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "- order_id integer PRIMARY KEY AUTO_INCREMENT NOT NULL",
+      "startIndex": 12824,
+      "endIndex": 12878,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "В таблице 158 строк",
+      "startIndex": 12879,
+      "endIndex": 12898,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Ответ: 158",
+      "startIndex": 12899,
+      "endIndex": 12909,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "4. Установите последовательность НАПИСАНИЯ операторов в запросе",
+      "startIndex": 12910,
+      "endIndex": 12973,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT",
+      "startIndex": 12974,
+      "endIndex": 12980,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "ORDER BY",
+      "startIndex": 12981,
+      "endIndex": 12989,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "GROUP BY",
+      "startIndex": 12990,
+      "endIndex": 12998,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "HAVING",
+      "startIndex": 12999,
+      "endIndex": 13005,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "WHERE",
+      "startIndex": 13006,
+      "endIndex": 13011,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "a — 1, b — 5, c — 3, d — 4, e — 2",
+      "startIndex": 13012,
+      "endIndex": 13045,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "5. Корректен ли следующий запрос?",
+      "startIndex": 13046,
+      "endIndex": 13079,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Таблица Countries:",
+      "startIndex": 13080,
+      "endIndex": 13098,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "- Country_Code integer NOT NULL,",
+      "startIndex": 13099,
+      "endIndex": 13131,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "- Country_Name varchar(20) NOT NULL",
+      "startIndex": 13132,
+      "endIndex": 13167,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "- city_id integer",
+      "startIndex": 13168,
+      "endIndex": 13185,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "SELECT Country_Name, COUNT(distinct city_id)",
+      "startIndex": 13187,
+      "endIndex": 13232,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "FROM Countries",
+      "startIndex": 13233,
+      "endIndex": 13247,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "GROUP BY Country_Code",
+      "startIndex": 13248,
+      "endIndex": 13269,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Запрос максимально корректен и отработает во всех СУБД",
+      "startIndex": 13270,
+      "endIndex": 13325,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Запрос некорректен, поскольку нет оператора HAVING",
+      "startIndex": 13326,
+      "endIndex": 13376,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Запрос отработает только в MySQL, в других СУБД нужно группировать по Country_Name",
+      "startIndex": 13377,
+      "endIndex": 13459,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Запрос некорректен, поскольку здесь нам не нужен GROUP BY",
+      "startIndex": 13460,
+      "endIndex": 13517,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "6. Зачем нам нужен оператор HAVING?",
+      "startIndex": 13518,
+      "endIndex": 13553,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Для фильтрации данных в исходной таблице",
+      "startIndex": 13554,
+      "endIndex": 13594,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Для группировки",
+      "startIndex": 13595,
+      "endIndex": 13610,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Для фильтрации уже агрегированных данных",
+      "startIndex": 13611,
+      "endIndex": 13651,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Для сортировки",
+      "startIndex": 13652,
+      "endIndex": 13666,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "7. ",
+      "startIndex": 13667,
+      "endIndex": 13670,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "1 Можно ли использовать оператор HAVING без GROUP BY?",
+      "startIndex": 13671,
+      "endIndex": 13724,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "2 Можно ли использовать GROUP BY без HAVING",
+      "startIndex": 13725,
+      "endIndex": 13768,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "1 Да 2 Да",
+      "startIndex": 13769,
+      "endIndex": 13778,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "1 Да 2 Нет",
+      "startIndex": 13779,
+      "endIndex": 13789,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "1 Нет 2 Да",
+      "startIndex": 13790,
+      "endIndex": 13800,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "1 Нет 2 Нет",
+      "startIndex": 13801,
+      "endIndex": 13812,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": ")",
+      "startIndex": 13813,
+      "endIndex": 13814,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "8. Какие функции относятся к агрегатным в MySQL?",
+      "startIndex": 13815,
+      "endIndex": 13863,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "DATE()",
+      "startIndex": 13864,
+      "endIndex": 13870,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "MIN()",
+      "startIndex": 13871,
+      "endIndex": 13876,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "LENGTH()",
+      "startIndex": 13877,
+      "endIndex": 13885,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "GROUP_CONCAT()",
+      "startIndex": 13886,
+      "endIndex": 13900,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "GROUP BY ",
+      "startIndex": 13901,
+      "endIndex": 13910,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "COUNT()",
+      "startIndex": 13911,
+      "endIndex": 13918,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "DISTINCT()",
+      "startIndex": 13919,
+      "endIndex": 13929,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "LEFT()",
+      "startIndex": 13930,
+      "endIndex": 13936,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "TRIM()",
+      "startIndex": 13937,
+      "endIndex": 13943,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "SUM()",
+      "startIndex": 13944,
+      "endIndex": 13949,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "9. Можно ли использовать агрегатную функцию без GROUP BY?",
+      "startIndex": 13950,
+      "endIndex": 14007,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": false
+    },
+    {
+      "text": "Да",
+      "startIndex": 14008,
+      "endIndex": 14010,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    },
+    {
+      "text": "Нет",
+      "startIndex": 14011,
+      "endIndex": 14014,
+      "tabId": "t.0",
+      "namedStyleType": "NORMAL_TEXT",
+      "isListItem": true
+    }
+  ],
+  "document_url": "https://docs.google.com/document/d/1QwFeHgoZcMytHYKwkjH0s5HzIEruLx8jFaH0keJPl-A"
+}
